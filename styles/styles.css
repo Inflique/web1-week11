@@ -1,0 +1,8 @@
+body{
+    background-color: aliceblue;
+}
+
+section:nth-child(1) article{
+    grid-template-columns: 300px 1fr 2fr;
+}
+
